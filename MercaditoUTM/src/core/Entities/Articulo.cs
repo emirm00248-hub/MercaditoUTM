@@ -1,0 +1,13 @@
+namespace MercaditoUTM.src.core.Entities
+{
+    public class Articulo
+    {
+        public string Nombre { get; set; }
+        public string Descripcion { get; set; }
+        public string Marca { get; set; }
+        public string Modelo { get; set; }
+        public string SKU { get; set; }
+        public decimal Precio { get; set; }
+        public int Stock { get; set; }
+    }
+}
